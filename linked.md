@@ -1,1 +1,1 @@
-linked  [[my internal link|page 2]]
+linked  [[page 2|page 2]]
