@@ -1,1 +1,1 @@
-[Mongoose](_mongoose)
+[Mongoose](mongoose)
