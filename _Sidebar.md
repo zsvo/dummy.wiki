@@ -1,2 +1,3 @@
 sidebar
-[root](www.root.cz)
+
+[root](http://www.root.cz)
